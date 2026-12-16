@@ -1,15 +1,20 @@
-1. HTML Heading Elements
-What I Learned
-HTML heading elements (h1 to h6).
-Understanding the hierarchy of headings.
-Structuring webpage content using headings.
-Organizing chapters, sections, and subsections.
-Practice
+# 📚 HTML Heading Elements
 
-Created a Book structure using HTML heading elements.
+## 📖 What I Learned
+- Understanding HTML heading elements (`<h1>` to `<h6>`).
+- Learning the hierarchy and importance of heading tags.
+- Structuring webpage content using headings.
+- Organizing content into chapters, sections, and subsections.
 
-Technologies
-HTML5
-Status
+## 💻 Practice
+Created a **Book structure** using HTML heading elements to represent:
+- Book title
+- Chapters
+- Sections
+- Subsections and diagrams
 
-Completed ✅
+## 🛠️ Technologies Used
+- HTML5
+
+## ✅ Status
+**Completed** 
